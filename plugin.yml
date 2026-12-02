@@ -1,6 +1,6 @@
 id: kidev.past-echo
 name: Past echo
-version: 0.1.0
+version: 1.0.0
 author: kidev
 description: During the build phase, the other team's last build stays in view on the map, as the scoreboard (Tab) shows it.
 proleak: ">=0.1"
