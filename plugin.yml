@@ -1,9 +1,9 @@
 id: kidev.past-echo
-name: Past echo
-version: 1.0.0
+name: Past Echo
+version: 1.0.2
 author: kidev
 description: During the build phase, the other team's last build stays in view on the map, as the scoreboard (Tab) shows it.
-proleak: ">=0.1"
+proleak: ">=0.3"
 entry: main.py
 icon: icon.png
 update:
